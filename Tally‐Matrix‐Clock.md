@@ -1,4 +1,9 @@
-Tally-Matrix-Clock
+
+
+https://github.com/user-attachments/assets/5d5e4996-190a-438f-aab8-cffb0c662fcf
+<img width="1125" height="2436" alt="Image 10-18-25 at 12 14" src="https://github.com/user-attachments/assets/216f6a5b-5642-488a-a7f2-8aebdc085925" />
+
+
 Overview
 Tally-Matrix-Clock is an iOS/tvOS clock application that displays time using a visual tally/matrix counting system instead of traditional digits.
 Concept
